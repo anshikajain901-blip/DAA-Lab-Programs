@@ -1,2 +1,14 @@
-# DAA-Lab-Programs
-Design and Analysis of Algorithms (DAA) lab programs, practical files, and assignments using C/C++.
+Fibonacci Series Using Recursion
+def fibonacci(n):
+    if n == 0:
+        return 0
+    elif n == 1:
+        return 1
+    else:
+        return fibonacci(n - 1) + fibonacci(n - 2)
+
+n = int(input("Enter the number of terms: "))
+
+print("Fibonacci Series:")
+for i in range(n):
+    print(fibonacci(i), end=" ")
